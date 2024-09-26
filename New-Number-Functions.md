@@ -10,7 +10,7 @@ The following are a list of new functions that can be utilized.
 <br />
 
 ### factors
-Will return a list of the factors of said number,
+Will return a list of the factors of said number.
 ```lua
 x = 20
 print(x.factors)
