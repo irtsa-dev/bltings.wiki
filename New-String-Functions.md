@@ -59,3 +59,12 @@ Will split the string into a list comprising of substrings of sizes equal to `gr
 print("Hello! How are you?".group(3))
 -- ["Hel", "lo!", " Ho", "w a", "re ", "you", "?"]
 ```
+<br />
+<br />
+
+### list
+Will return the string as a list.
+```lua
+print("hello!".list)
+-- ["h", "e", "l", "l", "o", "!"]
+```
