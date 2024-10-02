@@ -90,11 +90,20 @@ print(decimalfraction (10))
 <br />
 <br />
 
-### baseConvert `(value, base)`
+### baseToDecimal `(value, base)`
 Will convert the number `value` variable assuming base 10 into given `base` base and will return as list.
 ```lua
 print(baseConvert(100, 7))
 -- [2, 0, 2]
+```
+<br />
+<br />
+
+### decimalToBase `(value, base)`
+Will convert the number `value` variable into base 10 from given `base` and will return as number.
+```lua
+print(baseToDecimal("4d2", 16))
+-- 1234
 ```
 <br />
 <br />
