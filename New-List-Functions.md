@@ -45,6 +45,15 @@ print([1, 3, 8, 5, 1, 5, 0].minIndex)
 <br />
 <br />
 
+### hasItem `(item)`
+Will return true if the list contains the item provided, false if otherwise.
+```lua
+print([1, 3, 8, 5, 1, 5, 0].hasItem(8))
+-- 1(true)
+```
+<br />
+<br />
+
 ### delete `(item)`
 Will delete the first instance of the given `item` from list and will also return said list.
 ```lua
