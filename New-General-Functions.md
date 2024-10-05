@@ -206,3 +206,39 @@ Will return the md5 hash of all child folder and file paths concatenated of the 
 print(folderhash(get_shell.host_computer.File("/home")))
 -- returns "9c746492c2295b799aa637d641b3998a"
 ```
+<br />
+<br />
+
+### log`(number, base)`
+Will return the log with the base of the given `base` of the provided number `number`.
+```lua
+print(log(100,10))
+-- returns 2.43757
+```
+<br />
+<br />
+
+### nlog`(number)`
+Will return the natural log of the provided number `number`.
+```lua
+print(nlog(100))
+-- returns 4.62607
+```
+<br />
+<br />
+
+### log10`(number)`
+Will return the log with the base of 10 of the provided number `number`.
+```lua
+print(log10(100))
+-- returns 2
+```
+<br />
+<br />
+
+### e
+Will return Euler's number.
+```lua
+print(e)
+-- returns 2.718281828459045
+```
