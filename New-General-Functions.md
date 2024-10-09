@@ -209,15 +209,6 @@ print(folderhash(get_shell.host_computer.File("/home")))
 <br />
 <br />
 
-### log`(number, base)`
-Will return the log with the base of the given `base` of the provided number `number`.
-```lua
-print(log(100,10))
--- returns 2.43757
-```
-<br />
-<br />
-
 ### nlog`(number)`
 Will return the natural log of the provided number `number`.
 ```lua
