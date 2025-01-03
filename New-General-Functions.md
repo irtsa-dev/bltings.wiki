@@ -233,3 +233,21 @@ Will return Euler's number.
 print(e)
 -- returns 2.718281828459045
 ```
+<br />
+<br />
+
+### rndint`(min, max)`
+Will return a random whole number between the provided `min` and `max` values inclusive.
+```lua
+print(rndint(0, 2))
+-- returns 1
+```
+<br />
+<br />
+
+### rnduni`(min, max, decimals)`
+Will return a random decimal number between the provided `min` and `max` values inclusive, rounded to the given `decimal` decimal places.
+```lua
+print(rndint(0, 2, 4))
+-- returns 1.3455
+```
