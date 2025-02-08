@@ -34,11 +34,11 @@ print("hello".lfill(10, " "))
 ### rfill `(amount, filler)`
 Will fill space on the right side of the said string using `filler` until the length of the string is equal to `amount`.
 ```lua
-print("hello".lfill(20))
+print("hello".rfill(20))
 -- "hello000000000000000"
 
 
-print("hello".lfill(10, " "))
+print("hello".rfill(10, " "))
 -- "hello               "
 ```
 <br />
