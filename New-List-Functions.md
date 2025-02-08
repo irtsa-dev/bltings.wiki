@@ -85,7 +85,7 @@ print([1, 2, 2, 1, 3].deleteAll(1))
 <br />
 
 ### set
-Will delete the all duplicates from list and will also return said list.
+Will delete all duplicates from list and will also return said list.
 ```lua
 newlist = [1, 2, 2, 1, 3]
 newlist.set
@@ -127,7 +127,7 @@ print([1, 3, 8, 5, 1, 5, 0].median)
 <br />
 
 ### mode
-Will return the smallest value in the list.
+Will return the most common value in the list.
 ```lua
 print([1, 3, 8, 5, 1, 5, 0].mode)
 -- 1
